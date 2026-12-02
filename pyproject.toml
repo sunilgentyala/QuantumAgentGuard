@@ -9,7 +9,7 @@ description = "Static analysis for AI agent codebases: agentic vulnerability pat
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Sunil Gentyala", email = "sunil.gentyala@ieee.org" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 classifiers = [
     "Programming Language :: Python :: 3",
